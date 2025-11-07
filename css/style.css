@@ -1,0 +1,381 @@
+
+                    /* Get rid of top margin on first element in any rich text element */
+                    .w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+                        margin-top: 0 !important;
+                    }
+
+                    /* Get rid of bottom margin on last element in any rich text element */
+                    .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+                        margin-bottom: 0 !important;
+                    }
+                    
+            * {
+                -webkit-font-smoothing: antialiased;
+                -moz-osx-font-smoothing: grayscale;
+            }
+
+                    /* 
+  Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+  Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+  Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+  */
+                    /*
+  a,
+  .w-input,
+  .w-select,
+  .w-tab-link,
+  .w-nav-link,
+  .w-dropdown-btn,
+  .w-dropdown-toggle,
+  .w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+  }
+  */
+                    /* Prevent all click and hover interaction with an element */
+                    .pointer-events-off {
+                        pointer-events: none;
+                    }
+
+                    /* Enables all click and hover interaction with an element */
+                    .pointer-events-on {
+                        pointer-events: auto;
+                    }
+
+                    /* Snippet enables you to add class of div-square which creates and maintains a 1:1 dimension of a div.*/
+                    .div-square::after {
+                        content: "";
+                        display: block;
+                        padding-bottom: 100%;
+                    }
+
+                    /*Hide focus outline for main content element*/
+                    main:focus-visible {
+                        outline: -webkit-focus-ring-color auto 0px;
+                    }
+
+                    /* Make sure containers never lose their center alignment*/
+                    .container-medium, .container-small, .container-large {
+                        margin-right: auto !important;
+                        margin-left: auto !important;
+                    }
+
+                    /*Reset selects, buttons, and links styles*/
+                    .w-input, .w-select, a {
+                        color: inherit;
+                        text-decoration: inherit;
+                        font-size: inherit;
+                    }
+
+                    /*Apply "..." after 3 lines of text */
+                    .text-style-3lines {
+                        display: -webkit-box;
+                        overflow: hidden;
+                        -webkit-line-clamp: 3;
+                        -webkit-box-orient: vertical;
+                    }
+
+                    /* Apply "..." after 2 lines of text */
+                    .text-style-2lines {
+                        display: -webkit-box;
+                        overflow: hidden;
+                        -webkit-line-clamp: 2;
+                        -webkit-box-orient: vertical;
+                    }
+
+                    /* Apply "..." at 100% width */
+                    .truncate-width {
+                        width: 100%;
+                        white-space: nowrap;
+                        overflow: hidden;
+                        text-overflow: ellipsis;
+                    }
+
+                    /* Removes native scrollbar */
+                    .no-scrollbar {
+                        -ms-overflow-style: none;
+                    overflow: -moz-scrollbars-none;
+                         }
+
+                    .no-scrollbar::-webkit-scrollbar {
+                        display: none;
+                    }
+
+                    /* Adds inline flex display */ .display-inlineflex {
+                        display: inline-flex;
+                    }
+
+                    /* These classes are never overwritten */
+                    .hide {
+                        display: none !important;
+                    }
+
+                    @media screen and (max-width: 991px) {
+                        .hide, .hide-tablet {
+                            display: none !important;
+                        }
+                    }
+
+                    @media screen and (max-width: 767px) {
+                        .hide-mobile-landscape {
+                            display: none !important;
+                        }
+                    }
+
+                    @media screen and (max-width: 479px) {
+                        .hide-mobile {
+                            display: none !important;
+                        }
+                    }
+
+                    .margin-0 {
+                        margin: 0rem !important;
+                    }
+
+                    .padding-0 {
+                        padding: 0rem !important;
+                    }
+
+                    .spacing-clean {
+                        padding: 0rem !important;
+                        margin: 0rem !important;
+                    }
+
+                    .margin-top {
+                        margin-right: 0rem !important;
+                        margin-bottom: 0rem !important;
+                        margin-left: 0rem !important;
+                    }
+
+                    .padding-top {
+                        padding-right: 0rem !important;
+                        padding-bottom: 0rem !important;
+                        padding-left: 0rem !important;
+                    }
+
+                    .margin-right {
+                        margin-top: 0rem !important;
+                        margin-bottom: 0rem !important;
+                        margin-left: 0rem !important;
+                    }
+
+                    .padding-right {
+                        padding-top: 0rem !important;
+                        padding-bottom: 0rem !important;
+                        padding-left: 0rem !important;
+                    }
+
+                    .margin-bottom {
+                        margin-top: 0rem !important;
+                        margin-right: 0rem !important;
+                        margin-left: 0rem !important;
+                    }
+
+                    .padding-bottom {
+                        padding-top: 0rem !important;
+                        padding-right: 0rem !important;
+                        padding-left: 0rem !important;
+                    }
+
+                    .margin-left {
+                        margin-top: 0rem !important;
+                        margin-right: 0rem !important;
+                        margin-bottom: 0rem !important;
+                    }
+
+                    .padding-left {
+                        padding-top: 0rem !important;
+                        padding-right: 0rem !important;
+                        padding-bottom: 0rem !important;
+                    }
+
+                    .margin-horizontal {
+                        margin-top: 0rem !important;
+                        margin-bottom: 0rem !important;
+                    }
+
+                    .padding-horizontal {
+                        padding-top: 0rem !important;
+                        padding-bottom: 0rem !important;
+                    }
+
+                    .margin-vertical {
+                        margin-right: 0rem !important;
+                        margin-left: 0rem !important;
+                    }
+
+                    .padding-vertical {
+                        padding-right: 0rem !important;
+                        padding-left: 0rem !important;
+                    }
+
+                    .dynamic-next-steps-link::before {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                    }
+
+                    .transitionfix {
+  -webkit-backface-visibility: hidden;
+  -moz-backface-visibility: hidden;
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+}
+
+                    .kids_image {
+                        pointer-events: none;
+                    }
+
+                    .values_image {
+                        pointer-events: none;
+                    }
+
+                    .international-partnerships_image {
+                        pointer-events: none;
+                    }
+
+                    .serve-opportunities_image {
+                        pointer-events: none;
+                    }
+
+                    .harbor-base-convictions_image {
+                        pointer-events: none;
+                    }
+
+                    .kids_text-wrapper .kids_image {
+                        opacity: 0;
+                    }
+
+                    .values_text-wrapper .values_image {
+                        opacity: 0;
+                    }
+
+                    .international-partnerships_text-wrapper .international-partnerships_image {
+                        opacity: 0;
+                    }
+
+                    .serve-opportunities_text-wrapper .serve-opportunities_image {
+                        opacity: 0;
+                    }
+
+                    .harbor-base-convictions_text-wrapper .harbor-base-convictions_image {
+                        opacity: 0;
+                    }
+
+                    .kids_text-wrapper:nth-child(1) .kids_image {
+                        opacity: 1;
+                    }
+
+                    .values_text-wrapper:nth-child(1) .values_image {
+                        opacity: 1;
+                    }
+
+                    .international-partnerships_text-wrapper:nth-child(1) .international-partnerships_image {
+                        opacity: 1;
+                    }
+
+                    .serve-opportunities_text-wrapper:nth-child(1) .serve-opportunities_image {
+                        opacity: 1;
+                    }
+
+                    .harbor-base-convictions_text-wrapper:nth-child(1) .harbor-base-convictions_image {
+                        opacity: 1;
+                    }
+
+                    @media screen and (min-width: 992px) {
+                        .kids_text-wrapper:nth-child(1) .kids_subheading {
+                            color: #7e7e7e;
+                            border-color: #7e7e7e
+                        }
+
+                        .values_text-wrapper:nth-child(1) .values_subheading {
+                            color: #7e7e7e;
+                            border-color: #7e7e7e
+                        }
+
+                        .international-partnerships_text-wrapper:nth-child(1) .international-partnerships_subheading {
+                            color: #7e7e7e;
+                            border-color: #7e7e7e
+                        }
+
+                        .serve-opportunities_text-wrapper:nth-child(1) .serve-opportunities_subheading {
+                            color: #7e7e7e;
+                            border-color: #7e7e7e
+                        }
+
+                        .harbor-base-convictions_text-wrapper:nth-child(1) .harbor-base-convictions_subheading {
+                            color: #7e7e7e;
+                            border-color: #7e7e7e
+                        }
+                    }
+
+                    @media screen and (max-width: 991px) {
+                        .serve-opportunities_text-wrapper .serve-opportunities_image {
+                            opacity: 1;
+                        }
+
+                        .harbor-base-convictions_text-wrapper .harbor-base-convictions_image {
+                            opacity: 1;
+                        }
+                    }
+
+                    @media screen and (max-width: 767px) {
+                        .kids_text-wrapper .kids_image {
+                            opacity: 1;
+                        }
+
+                        .values_text-wrapper .values_image {
+                            opacity: 1;
+                        }
+
+                        .international-partnerships_text-wrapper .international-partnerships_image {
+                            opacity: 1;
+                        }
+                    }
+
+                    html {
+                        font-size: 1rem;
+                    }
+
+                    @media screen and (max-width: 1440px) {
+                        html {
+                            font-size: calc(0.39866369710467703rem + 0.6681514476614699vw);
+                        }
+                    }
+
+                    @media screen and (max-width: 991px) {
+                        html {
+                            font-size: calc(0.44698660714285715rem + 0.8928571428571428vw);
+                        }
+                    }
+
+                    @media screen and (max-width: 767px) {
+                        html {
+                            font-size: calc(0.3342013888888889rem + 1.3888888888888888vw);
+                        }
+                    }
+
+                    @media screen and (max-width: 479px) {
+                        html {
+                            font-size: calc(0.7494769874476988rem + 0.8368200836820083vw);
+                        }
+                    }
+
+                    .is-sticky {
+                        position: fixed;
+                        left: 0%;
+                        top: auto;
+                        right: 0%;
+                        bottom: 0%;
+                        z-index: 1;
+                    }
+
+                    #Email-Events-Sign-Up::placeholder {
+                        color: white;
+                        
+  }
